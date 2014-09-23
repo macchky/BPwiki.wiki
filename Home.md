@@ -1,3 +1,4 @@
 # Welcome to the BPwiki !
 
-### [ゴーストホテル]()
+## 武器・アイテム湧きリスト
+### [ゴーストホテル](https://github.com/macchky/BPwiki/wiki/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%9B%E3%83%86%E3%83%AB)
