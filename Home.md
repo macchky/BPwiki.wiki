@@ -2,6 +2,6 @@
 
 ### 武器・アイテム湧きリスト
 #### [黒兵舎](https://github.com/macchky/BPwiki/wiki/%E9%BB%92%E5%85%B5%E8%88%8E)
-#### [空港](https://github.com/macchky/BPwiki/wiki/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%9B%E3%83%86%E3%83%AB)
-#### [風車](https://github.com/macchky/BPwiki/wiki/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%9B%E3%83%86%E3%83%AB)
+#### [空港](https://github.com/macchky/BPwiki/wiki/%E7%A9%BA%E6%B8%AF)
+#### [風車](https://github.com/macchky/BPwiki/wiki/%E9%A2%A8%E8%BB%8A)
 #### [ゴーストホテル](https://github.com/macchky/BPwiki/wiki/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%9B%E3%83%86%E3%83%AB)
