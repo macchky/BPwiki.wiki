@@ -1,6 +1,6 @@
 # Welcome to the BPwiki !
 
-> **_Breaking Point v0.1350 時点_**
+> **_Breaking Point v0.1350 時点最新_**
 
 #### 武器・アイテム湧き一覧
 * **[黒兵舎](https://github.com/macchky/BPwiki/wiki/%E9%BB%92%E5%85%B5%E8%88%8E)**
