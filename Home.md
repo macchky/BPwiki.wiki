@@ -1,5 +1,7 @@
 # Welcome to the BPwiki !
 
+> **_Breaking Point v0.1350 時点_**
+
 ### 武器・アイテム湧きリスト
 #### [黒兵舎](https://github.com/macchky/BPwiki/wiki/%E9%BB%92%E5%85%B5%E8%88%8E)
 #### [空港](https://github.com/macchky/BPwiki/wiki/%E7%A9%BA%E6%B8%AF)
