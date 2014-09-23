@@ -13,4 +13,4 @@
 
 #### [作成可能オブジェクト](https://github.com/macchky/BPwiki/wiki/%E4%BD%9C%E6%88%90%E5%8F%AF%E8%83%BD%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88)
 
-#### [バックパック一覧](https://github.com/macchky/BPwiki/wiki/%E3%83%90%E3%83%83%E3%82%AF%E3%83%91%E3%83%83%E3%82%AF)
+#### [バックパック等一覧](https://github.com/macchky/BPwiki/wiki/%E3%83%90%E3%83%83%E3%82%AF%E3%83%91%E3%83%83%E3%82%AF)
