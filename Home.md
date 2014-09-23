@@ -5,3 +5,4 @@
 #### [空港](https://github.com/macchky/BPwiki/wiki/%E7%A9%BA%E6%B8%AF)
 #### [風車](https://github.com/macchky/BPwiki/wiki/%E9%A2%A8%E8%BB%8A)
 #### [ゴーストホテル](https://github.com/macchky/BPwiki/wiki/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%9B%E3%83%86%E3%83%AB)
+#### [ヘリクラッシュ](https://github.com/macchky/BPwiki/wiki/%E3%83%98%E3%83%AA%E3%82%AF%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5)
