@@ -8,7 +8,7 @@
 * **[空港](https://github.com/macchky/BPwiki/wiki/%E7%A9%BA%E6%B8%AF)**
 * **[風車](https://github.com/macchky/BPwiki/wiki/%E9%A2%A8%E8%BB%8A)**
 * **[ゴーストホテル](https://github.com/macchky/BPwiki/wiki/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%9B%E3%83%86%E3%83%AB)**
-* **[ヘリクラッシュ](ヘリクラッシュ.md)**
+* **[ヘリクラッシュ](ヘリクラッシュ)**
 
 #### [乗り物](https://github.com/macchky/BPwiki/wiki/%E4%BD%9C%E6%88%90%E5%8F%AF%E8%83%BD%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88)
 
