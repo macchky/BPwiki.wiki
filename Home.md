@@ -2,6 +2,7 @@
 
 > **_Breaking Point v0.1350 時点最新_**
 
+#### [弾薬によるダメージ比較](https://github.com/macchky/BPwiki/wiki/%E4%BD%9C%E6%88%90%E5%8F%AF%E8%83%BD%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88)
 #### 武器・アイテム湧き一覧
 * **[黒兵舎](https://github.com/macchky/BPwiki/wiki/%E9%BB%92%E5%85%B5%E8%88%8E)**
 * **[空港](https://github.com/macchky/BPwiki/wiki/%E7%A9%BA%E6%B8%AF)**
