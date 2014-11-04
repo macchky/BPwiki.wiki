@@ -1,6 +1,7 @@
 # Welcome to the BPwiki !
 
-> **_Breaking Point v0.1350 時点最新_**
+> **_Breaking Point v0.1393 時点最新_**  
+> **↑まだ一部だけ**
 
 **[For english user](Home-eng)**
 
