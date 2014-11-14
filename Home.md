@@ -1,9 +1,10 @@
 # Welcome to the BPwiki !
 [[/img/BP_screen_logos.png | width=600px]]
 > **_Breaking Point v0.1402 時点最新_**  
-> **↑まだ一部だけ**
 
 **[For english user](Home-eng)**
+
+#### [変更点](変更点)
 
 #### [弾薬によるダメージ比較](弾薬によるダメージ比較)
 #### [武器性能表](武器性能表)
