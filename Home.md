@@ -1,6 +1,6 @@
 # Welcome to the BPwiki !
 [[/img/BP_screen_logos.png | width=600px]]
-> **_Breaking Point v0.1402 時点最新_**  
+> **_Breaking Point v0.1413 時点最新_**  
 
 **[For english user](Home-eng)**  
 **[参考wiki](http://ameblo.jp/arma3/entry-11905329234.html)**
