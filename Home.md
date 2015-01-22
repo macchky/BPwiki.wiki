@@ -1,5 +1,5 @@
 # Welcome to the BPwiki !
-[[/img/logohd.png | width=600px]]
+[[/img/logohd.png | width=500px]]
 > **_Breaking Point v0.1462 時点最新_**  
 > **_↑一部だけ_**  
 
